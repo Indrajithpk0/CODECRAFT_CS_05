@@ -1,0 +1,14 @@
+# CODECRAFT_CS_05 - Network Packet Analyzer
+# No external dependencies required.
+# Uses Python standard library only:
+#   - socket
+#   - struct
+#   - textwrap
+#   - argparse
+#   - datetime
+#   - sys
+#   - os
+
+# Python >= 3.8 required
+# Linux OS required (AF_PACKET raw socket support)
+# Root/sudo privileges required at runtime

@@ -1,0 +1,69 @@
+======================================================================
+       CODECRAFT_CS_05 — Network Packet Analyzer
+       For Educational Use Only | Authorized Networks Only
+======================================================================
+  Capture started at: 2026-02-22 20:30:00
+======================================================================
+
+[!] ETHICAL USE NOTICE:
+    This tool is for educational and authorized network analysis only.
+    Unauthorized interception of network traffic is illegal.
+    Ensure you have explicit permission before capturing on any network.
+
+[+] Ethernet Frame:
+	 Destination MAC : A4:C3:F0:12:34:56
+	 Source MAC      : B8:27:EB:78:9A:BC
+	 Protocol        : 8
+	 IPv4 Packet:
+		 Version        : 4
+		 Header Length  : 20
+		 TTL            : 64
+		 Protocol       : TCP
+		 Source IP      : 192.168.1.10
+		 Destination IP : 142.250.182.14
+		 TCP Segment:
+			 Source Port      : 54321
+			 Destination Port : 443
+			 Sequence         : 3849201034
+			 Acknowledgement  : 2910384756
+			 Flags → URG:0 ACK:1 PSH:1 RST:0 SYN:0 FIN:0
+			 Data:
+				 \x16\x03\x01\x00\xc8\x01\x00\x00\xc4\x03\x03
+
+[+] Ethernet Frame:
+	 Destination MAC : FF:FF:FF:FF:FF:FF
+	 Source MAC      : A4:C3:F0:12:34:56
+	 Protocol        : 8
+	 IPv4 Packet:
+		 Version        : 4
+		 Header Length  : 20
+		 TTL            : 128
+		 Protocol       : UDP
+		 Source IP      : 192.168.1.10
+		 Destination IP : 8.8.8.8
+		 UDP Segment:
+			 Source Port      : 52345
+			 Destination Port : 53
+			 Length           : 45
+			 Data:
+				 \x12\x34\x01\x00\x00\x01\x00\x00\x00\x00\x00\x00
+
+[+] Ethernet Frame:
+	 Destination MAC : A4:C3:F0:12:34:56
+	 Source MAC      : C0:25:E9:11:22:33
+	 Protocol        : 8
+	 IPv4 Packet:
+		 Version        : 4
+		 Header Length  : 20
+		 TTL            : 255
+		 Protocol       : ICMP
+		 Source IP      : 192.168.1.1
+		 Destination IP : 192.168.1.10
+		 ICMP Packet:
+			 Type     : 8
+			 Code     : 0
+			 Checksum : 12345
+			 Data:
+				 \x00\x01\x02\x03\x04\x05\x06\x07\x08\x09
+
+[✓] Captured 3 packets. Stopping.
